@@ -1,6 +1,6 @@
 # Supported SSML Tags
 
-##  Speak
+## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/48/comment-o.png?raw=true) Speak
 
 The <speak> tag is the root element of all SSML text. All SSML-enhanced text must be enclosed within a pair of <speak> tags.
 
