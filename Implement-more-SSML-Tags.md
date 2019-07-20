@@ -1,5 +1,5 @@
 // template for additional closed SSML tags (position)
-`
+```javascript
             // SSML template tag
             // --------------
             // style toolbar button with icon
@@ -17,10 +17,11 @@
             }
             // add tag handler to quill toolbar
             toolbar.addHandler('ssml_template', ssml_template_handler.bind(this));
-`
+```
+
 
         // template for additional SSML tags (range)
-`
+```javascript
             // SSML template tag
             // --------------
             // style toolbar button with icon
@@ -43,10 +44,12 @@
             }
             // add tag handler to quill toolbar
             toolbar.addHandler('ssml_template', ssml_template_handler.bind(this));
-`
+```
+
 
         // template for additional dropdown SSML tags
-`
+```javascript
+
             // SSML template tag
             // ---------------
             // load texts for dropdown items
@@ -75,4 +78,4 @@
             }
             // add tag handler to quill toolbar
             toolbar.addHandler('ssml_template', ssml_template_handler.bind(this));
-`
+```
