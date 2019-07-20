@@ -79,4 +79,14 @@ function ssml_sayas_handler(value) {
 toolbar.addHandler('ssml_template', ssml_template_handler.bind(this));
 ```
 
-## 2. 
+## 2. Add a container and handler to ssmlToolbarOptions
+
+var ssmlToolbarOptions = {
+   container: [
+      ['template'], // Add this.
+   ],
+   handlers: {
+      'template': function () { }, // Add this.
+   }
+}
+```
