@@ -81,6 +81,7 @@ toolbar.addHandler('ssml_template', ssml_template_handler.bind(this));
 
 ## 2. Add a container and handler to ssmlToolbarOptions
 
+```javascript
 var ssmlToolbarOptions = {
    container: [
       ['template'], // Add this.
