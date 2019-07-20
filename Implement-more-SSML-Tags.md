@@ -1,22 +1,25 @@
-// template for additional closed SSML tags (position)
+## Template for additional closed SSML tags (position)
 ```javascript
-            // SSML template tag
-            // --------------
-            // style toolbar button with icon
-            document.querySelector('.ql-ssml_template').innerHTML = '<i class="template icon" title="Template"></i>';
-            function ssml_template_handler(value) {
-                // only if a position is currently selected
-                if (value) {
-                    // get the current position idndex
-                    const cursorPosition = this.quill.getSelection().index;
-                    // insert the single tag
-                    this.quill.insertText(cursorPosition, '<template/>');
-                    // set cursor position to the end of new tag
-                    this.quill.setSelection(cursorPosition + value.length + 20);
-                }
-            }
-            // add tag handler to quill toolbar
-            toolbar.addHandler('ssml_template', ssml_template_handler.bind(this));
+// SSML template tag
+// --------------
+
+// style toolbar button with icon
+document.querySelector('.ql-ssml_template').innerHTML = '<i class="template icon" title="Template"></i>';
+
+function ssml_template_handler(value) {
+   // only if a position is currently selected
+   if (value) {
+      // get the current position idndex
+      const cursorPosition = this.quill.getSelection().index;
+      // insert the single tag
+      this.quill.insertText(cursorPosition, '<template/>');
+      // set cursor position to the end of new tag
+      this.quill.setSelection(cursorPosition + value.length + 20);
+   }
+}
+
+// add tag handler to quill toolbar
+toolbar.addHandler('ssml_template', ssml_template_handler.bind(this));
 ```
 
 
