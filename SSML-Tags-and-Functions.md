@@ -2,13 +2,13 @@
 
 ## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/comment-o.png?raw=true) Speak
 
-The <speak> tag is the root element of all SSML text. All SSML-enhanced text must be enclosed within a pair of <speak> tags.
+The `<speak>` tag is the root element of all SSML text. All SSML-enhanced text must be enclosed within a pair of `<speak>` tags.
 
 `<speak></speak>`
 
 ## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/pause.png?raw=true) Break
 
-To add a pause to your text, use the <break> tag. You can set a pause based on strength (equivalent to the pause after a comma, a sentence, or a paragraph).
+To add a pause to your text, use the `<break>` tag. You can set a pause based on strength (equivalent to the pause after a comma, a sentence, or a paragraph).
 
 `<break strength="weak"/>`
 
@@ -19,7 +19,7 @@ To add a pause to your text, use the <break> tag. You can set a pause based on s
 
 ## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/volume-up.png?raw=true) Emphasize
 
-To emphasize words, use the <emphasis> tag. Emphasizing words changes the speaking rate and volume.
+To emphasize words, use the `<emphasis>` tag. Emphasizing words changes the speaking rate and volume.
 
 `<emphasis level="strong"></emphasis>`
 
@@ -31,19 +31,19 @@ This tag indicates that the input text should be spoken in a whispered voice rat
 
 ## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/language.png?raw=true) Language
 
-Specify another language for a specific word, phrase, or sentence with the <lang> tag. Foreign language words and phrases are generally spoken better when they are enclosed within a pair of <lang> tags. To specify the language, use the xml:lang attribute. These language codes are W3C language identification tags (ISO 639-3 for the language name and ISO 3166 for the country code).
+Specify another language for a specific word, phrase, or sentence with the `<lang>` tag. Foreign language words and phrases are generally spoken better when they are enclosed within a pair of `<lang>` tags. To specify the language, use the xml:lang attribute. These language codes are W3C language identification tags (ISO 639-3 for the language name and ISO 3166 for the country code).
 
 `<lang xml:lang="en-US"></lang>`
 
 ## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/paragraph.png?raw=true) Paragraph
 
-To add a pause between paragraphs in your text, use the <p> tag. Using this tag provides a longer pause than native speakers usually place at commas or the end of a sentence. Use the <p> tag to enclose the paragraph.
+To add a pause between paragraphs in your text, use the `<p>` tag. Using this tag provides a longer pause than native speakers usually place at commas or the end of a sentence. Use the `<p>` tag to enclose the paragraph.
 
 `<p></p>`
 
 ## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/keyboard-o.png?raw=true) Say-As
 
-Use the <say-as> tag with the interpret-as attribute to specify how to say certain characters, words, and numbers. This enables you to provide additional context to eliminate any ambiguity on how TTS should render the text.
+Use the `<say-as>` tag with the interpret-as attribute to specify how to say certain characters, words, and numbers. This enables you to provide additional context to eliminate any ambiguity on how TTS should render the text.
 
 `<say-as interpret-as="spell-out"></say-as>`
 
@@ -81,7 +81,7 @@ Use the `<sub>` tag with the alias attribute to substitute a different word (or 
 
 ## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/font.png?raw=true) Phonetic Pronunciation
 
-Use the <phoneme> tag with the ph attribute to uses the pronunciation specified instead of the standard pronunciation associated by default with the language used by the selected voice for the selected text.
+Use the `<phoneme>` tag with the ph attribute to uses the pronunciation specified instead of the standard pronunciation associated by default with the language used by the selected voice for the selected text.
 
 `<phoneme alphabet="ipa" ph="pɪˈkɑːn"></phoneme>`
 
