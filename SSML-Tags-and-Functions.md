@@ -73,13 +73,13 @@ Same as "say-as", but only for option "interpret-as". You also need to indicate 
 * m: Month.
 * y: Year.
 
-## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/font.png?raw=true) Substitute
+## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/edit.png?raw=true) Substitute
 
-Use the <sub> tag with the alias attribute to substitute a different word (or pronunciation) for selected text such as an acronym or abbreviation.
+Use the `<sub>` tag with the alias attribute to substitute a different word (or pronunciation) for selected text such as an acronym or abbreviation.
 
 `<sub alias="Enter Substitute Text Here"></sub>`
 
-## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/edit.png?raw=true) Phonetic Pronunciation
+## ![](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/32/font.png?raw=true) Phonetic Pronunciation
 
 Use the <phoneme> tag with the ph attribute to uses the pronunciation specified instead of the standard pronunciation associated by default with the language used by the selected voice for the selected text.
 
